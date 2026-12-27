@@ -1,0 +1,193 @@
+{
+  "security.workspace.trust.enabled": true,
+  "security.workspace.trust.startupPrompt": "always",
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  },
+  "search.exclude": {
+    "**/.git": true,
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true,
+    "**/*_Datasets/**": true,
+    "**/ETL_Datasets/**": true
+  },
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/__pycache__/**": true,
+    "**/.ipynb_checkpoints/**": true,
+    "**/*_Datasets/**": true,
+    "**/ETL_Datasets/**": true
+  },
+
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.indexing": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.inlayHints.variableTypes": false,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+
+  "notebook.formatOnSave.enabled": false,
+  "notebook.output.scrolling": true,
+  "notebook.output.textLineLimit": 30,
+  "jupyter.askForKernelRestart": false,
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.ruff": "explicit",
+    "source.organizeImports.ruff": "explicit"
+  },
+  "editor.formatOnSave": true,
+  "ruff.enable": true,
+
+  "sonarlint.pathToNodeExecutable": "",
+  "sonarlint.connectedMode.project": {},
+
+  "terminal.integrated.fontFamily": "Cascadia Mono, Consolas",
+  "terminal.integrated.fontSize": 24,
+  "terminal.integrated.lineHeight": 1.2,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.minimumContrastRatio": 4.5,
+  "terminal.integrated.copyOnSelection": true,
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.integrated.shellIntegration.decorationsEnabled": "both",
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.tabs.enabled": true,
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    }
+  },
+  "workbench.iconTheme": "vscode-icons",
+  "vsicons.projectDetection.disableDetect": false,
+  "vsicons.dontShowNewVersionMessage": true,
+  "markdown.styles": [
+    "./.vscode/colorful-preview.css"
+  ],
+  "notebook.outputFontFamily": "Cascadia Mono, Consolas, monospace",
+  "notebook.outputFontSize": 16,
+  "notebook.markup.fontFamily": "Cascadia Mono, Consolas, monospace",
+  "notebook.markup.fontSize": 16,
+  "editor.semanticHighlighting.enabled": true,
+  "editor.tokenColorCustomizations": {
+    "comments": "#7EE787 italic",
+    "strings": "#F9A8D4",
+    "keywords": "#67E8F9 bold",
+    "numbers": "#FDE047",
+    "types": "#C4B5FD",
+    "functions": "#FCA5A5 bold",
+    "variables": "#BFDBFE",
+    "textMateRules": [
+      {
+        "scope": ["entity.name.function", "support.function", "meta.function-call"],
+        "settings": { "foreground": "#FDA4AF", "fontStyle": "bold" }
+      },
+      {
+        "scope": ["constant.numeric", "constant.language", "constant.other"],
+        "settings": { "foreground": "#FDE047" }
+      },
+      {
+        "scope": ["keyword", "storage.type", "storage.modifier"],
+        "settings": { "foreground": "#67E8F9", "fontStyle": "bold" }
+      },
+      {
+        "scope": ["string", "string.quoted", "string.template"],
+        "settings": { "foreground": "#F9A8D4" }
+      },
+      {
+        "scope": ["entity.name.type", "support.type", "support.class"],
+        "settings": { "foreground": "#C4B5FD", "fontStyle": "bold" }
+      },
+      {
+        "scope": ["comment", "punctuation.definition.comment"],
+        "settings": { "foreground": "#7EE787", "fontStyle": "italic" }
+      }
+    ]
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "enabled": true,
+    "rules": {
+      "variable": { "foreground": "#BFDBFE" },
+      "parameter": { "foreground": "#FBCFE8", "fontStyle": "italic" },
+      "property": { "foreground": "#A5B4FC" },
+      "function": { "foreground": "#FDA4AF", "fontStyle": "bold" },
+      "method": { "foreground": "#FDBA74", "fontStyle": "bold" },
+      "class": { "foreground": "#C4B5FD", "fontStyle": "bold" },
+      "type": { "foreground": "#D8B4FE", "fontStyle": "bold" },
+      "namespace": { "foreground": "#93C5FD" },
+      "number": { "foreground": "#FDE047" },
+      "string": { "foreground": "#F9A8D4" }
+    }
+  },
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#1E1B4B",
+    "titleBar.activeForeground": "#F8FAFC",
+    "titleBar.inactiveBackground": "#111827",
+    "titleBar.inactiveForeground": "#94A3B8",
+    "activityBar.background": "#0A1020",
+    "activityBar.foreground": "#A78BFA",
+    "activityBar.inactiveForeground": "#8FA3BF",
+    "activityBar.activeBorder": "#F472B6",
+    "activityBar.activeBackground": "#172554",
+    "activityBar.border": "#312E81",
+    "activityBarBadge.background": "#22D3EE",
+    "activityBarBadge.foreground": "#07111F",
+    "statusBar.background": "#0A1020",
+    "statusBar.foreground": "#22D3EE",
+    "statusBar.border": "#1E293B",
+    "sideBar.border": "#1E293B",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.activeSelectionBackground": "#312E81",
+    "list.hoverBackground": "#172554",
+    "list.hoverForeground": "#FDE047",
+    "list.focusForeground": "#FFFFFF",
+    "list.inactiveSelectionForeground": "#67E8F9",
+    "list.highlightForeground": "#FACC15",
+    "tree.indentGuidesStroke": "#22D3EE",
+    "editor.background": "#090D18",
+    "editor.foreground": "#E2E8F0",
+    "editorCursor.foreground": "#F472B6",
+    "editorLineNumber.foreground": "#64748B",
+    "editorLineNumber.activeForeground": "#FDE047",
+    "editor.selectionBackground": "#312E81AA",
+    "editor.wordHighlightBackground": "#164E63AA",
+    "editorIndentGuide.background1": "#1E293B",
+    "editorIndentGuide.activeBackground1": "#22D3EE",
+    "editorBracketHighlight.foreground1": "#67E8F9",
+    "editorBracketHighlight.foreground2": "#F9A8D4",
+    "editorBracketHighlight.foreground3": "#FDE047",
+    "editorBracketHighlight.foreground4": "#86EFAC",
+    "notebook.cellBorderColor": "#334155",
+    "notebook.cellEditorBackground": "#111827",
+    "notebook.focusedCellBorder": "#22D3EE",
+    "notebook.outputContainerBorderColor": "#475569",
+    "notebook.selectedCellBorder": "#A78BFA",
+    "notebook.symbolHighlightBackground": "#164E63AA",
+
+    "terminal.background": "#111827",
+    "terminal.foreground": "#F8FAFC",
+    "terminal.selectionBackground": "#334155",
+    "terminalCursor.foreground": "#38BDF8",
+    "terminal.ansiBlack": "#0F172A",
+    "terminal.ansiRed": "#FB7185",
+    "terminal.ansiGreen": "#4ADE80",
+    "terminal.ansiYellow": "#FACC15",
+    "terminal.ansiBlue": "#60A5FA",
+    "terminal.ansiMagenta": "#E879F9",
+    "terminal.ansiCyan": "#22D3EE",
+    "terminal.ansiWhite": "#E2E8F0",
+    "terminal.ansiBrightBlack": "#64748B",
+    "terminal.ansiBrightRed": "#FDA4AF",
+    "terminal.ansiBrightGreen": "#86EFAC",
+    "terminal.ansiBrightYellow": "#FDE047",
+    "terminal.ansiBrightBlue": "#93C5FD",
+    "terminal.ansiBrightMagenta": "#F0ABFC",
+    "terminal.ansiBrightCyan": "#67E8F9",
+    "terminal.ansiBrightWhite": "#FFFFFF"
+  },
+
+  "extensions.autoUpdate": true,
+  "extensions.autoCheckUpdates": true
+}
